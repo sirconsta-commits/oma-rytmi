@@ -1,8 +1,8 @@
 // Tallentaa sovelluksen puhelimeen, jotta se toimii myös ilman nettiä.
 // vite.config.js täyttää version ja tiedostolistan käännöksen yhteydessä.
 // Poistaa vain omat varastonsa: samassa osoitteessa on muitakin sovelluksia.
-const VERSION = 'oma-rytmi-05249f0543';
-const FILES = ["assets/albert-sans-latin-500-normal-DgLkPPoI.woff2","assets/albert-sans-latin-600-normal-oXQCKTgr.woff2","assets/albert-sans-latin-700-normal-DgOEoPJK.woff2","assets/albert-sans-latin-ext-500-normal-Dt4uTlBJ.woff2","assets/albert-sans-latin-ext-600-normal-BceVUb7B.woff2","assets/albert-sans-latin-ext-700-normal-DbCorJcG.woff2","assets/arima-extra-700-normal-BUowdb_e.woff2","assets/arima-latin-700-normal-9SPrN6Rw.woff2","assets/arima-latin-ext-700-normal-nXxgbwOq.woff2","assets/index-DnJZ37Qf.css","assets/index-oaiTVcb1.js","assets/vesi-J_IrvIEG.jpg","./","kuvake-180.png","kuvake-192.png","kuvake-512.png","kuvake-reuna.png","manifest.webmanifest"];
+const VERSION = 'oma-rytmi-de60517419';
+const FILES = ["assets/albert-sans-latin-500-normal-DgLkPPoI.woff2","assets/albert-sans-latin-600-normal-oXQCKTgr.woff2","assets/albert-sans-latin-700-normal-DgOEoPJK.woff2","assets/albert-sans-latin-ext-500-normal-Dt4uTlBJ.woff2","assets/albert-sans-latin-ext-600-normal-BceVUb7B.woff2","assets/albert-sans-latin-ext-700-normal-DbCorJcG.woff2","assets/arima-extra-700-normal-BUowdb_e.woff2","assets/arima-latin-700-normal-9SPrN6Rw.woff2","assets/arima-latin-ext-700-normal-nXxgbwOq.woff2","assets/index-BrZ_iAh8.css","assets/index-jnjSBQRr.js","assets/vesi-J_IrvIEG.jpg","./","kuvake-180.png","kuvake-192.png","kuvake-512.png","kuvake-reuna.png","manifest.webmanifest"];
 
 self.addEventListener('install', (e) =>
   e.waitUntil(
