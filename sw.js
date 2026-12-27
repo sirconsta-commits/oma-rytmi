@@ -1,7 +1,7 @@
 // Tallentaa sovelluksen puhelimeen, jotta se toimii myös ilman nettiä.
 // vite.config.js täyttää version ja tiedostolistan käännöksen yhteydessä.
 // Poistaa vain omat varastonsa: samassa osoitteessa on muitakin sovelluksia.
-const VERSION = 'oma-rytmi-4590c9b176';
+const VERSION = 'oma-rytmi-fdfdf8f676';
 const FILES = ["assets/albert-sans-latin-500-normal-DgLkPPoI.woff2","assets/albert-sans-latin-600-normal-oXQCKTgr.woff2","assets/albert-sans-latin-700-normal-DgOEoPJK.woff2","assets/albert-sans-latin-ext-500-normal-Dt4uTlBJ.woff2","assets/albert-sans-latin-ext-600-normal-BceVUb7B.woff2","assets/albert-sans-latin-ext-700-normal-DbCorJcG.woff2","assets/arima-extra-700-normal-BUowdb_e.woff2","assets/arima-latin-700-normal-9SPrN6Rw.woff2","assets/arima-latin-ext-700-normal-nXxgbwOq.woff2","assets/index-CGtJMcrJ.js","assets/index-DSzW5p-z.css","assets/vesi-J_IrvIEG.jpg","./","kuvake-180.png","kuvake-192.png","kuvake-512.png","kuvake-reuna.png","manifest.webmanifest"];
 
 self.addEventListener('install', (e) =>
